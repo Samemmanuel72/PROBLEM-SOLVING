@@ -11,7 +11,7 @@ public:
             int newval = a[1];
             int idx = mpp[oldval];
             nums[idx] = newval;
-            mpp.erase(oldval);
+            
             mpp[newval] = idx;
         }
         return nums;
